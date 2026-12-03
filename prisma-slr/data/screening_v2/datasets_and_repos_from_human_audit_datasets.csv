@@ -1,0 +1,124 @@
+dataset,records,introduced_by,used_by,name_variants,rec_ids,example_evidence
+MVTec AD,22,,"v2-00043, v2-00123, v2-00271, v2-00646, v2-00716, v2-00813, v2-00912, v2-00935, v2-00959, v2-00988, v2-01221, v2-01380, v2-01858, v2-01863, v2-01935, v2-02056, v2-03037, v2-03188, v2-03354, v2-03624, v2-03641, v2-05899","MVTec, MVTec AD, MVTec-AD, MVTecAD","v2-00043, v2-00123, v2-00271, v2-00646, v2-00716, v2-00813, v2-00912, v2-00935, v2-00959, v2-00988, v2-01221, v2-01380, v2-01858, v2-01863, v2-01935, v2-02056, v2-03037, v2-03188, v2-03354, v2-03624, v2-03641, v2-05899",Extensive experiments on the MVTec-AD and VisA datasets
+VisA,16,,"v2-00043, v2-00271, v2-00813, v2-00935, v2-00959, v2-00988, v2-01221, v2-01380, v2-01858, v2-01863, v2-01935, v2-02056, v2-02849, v2-03188, v2-03624, v2-03641","ViSA, VisA, Visa","v2-00043, v2-00271, v2-00813, v2-00935, v2-00959, v2-00988, v2-01221, v2-01380, v2-01858, v2-01863, v2-01935, v2-02056, v2-02849, v2-03188, v2-03624, v2-03641",Extensive experiments on the MVTec-AD and VisA datasets
+AutoFactory,3,"v2-01835, v2-03244",v2-01527,,"v2-01527, v2-01835, v2-03244","The approach uses AutoFactory, a dataset of annotated specifications"
+four L-PBF manufacturing datasets from Oak Ridge National Laboratory,2,,"v2-00105, v2-01764",,"v2-00105, v2-01764","evaluated on four L-PBF manufacturing datasets from Oak Ridge National Laboratory, featuring various printer makes, models, and materials"
+IRWoZ,2,"v2-03953, v2-04193",v2-04193,,"v2-03953, v2-04193",we present an Industrial Robot Wizard-of-Oz Dialoguing Dataset (IRWoZ) focused on enabling HRC in manufacturing tasks
+Matterport3D,2,,"v2-02191, v2-05602","Matterport 3D, Matterport3D","v2-02191, v2-05602","Three scenes from the Matterport3D dataset were selected, along with corresponding instruction sequences and routes"
+MMAD,2,v2-06810,v2-01876,,"v2-01876, v2-06810","Evaluations on the MMAD benchmark reveal that Echo significantly improves adaptability, precision, and robustness"
+PHM 2010,2,,"v2-01051, v2-01608","PHM 2010, PHM2010","v2-01051, v2-01608",Experiments conducted on the PHM2010 dataset
+RoCoBench,2,,"v2-00236, v2-04945",,"v2-00236, v2-04945","The framework was first evaluated in RoCoBench, a standard multi-robot simulation"
+3D printer dataset from Kaggle,1,,v2-02733,,v2-02733,The proposed work was simulated using the 3D printer dataset from Kaggle
+AD-DualDiff,1,v2-01086,,,v2-01086,"we construct theAD-DualDiff dataset, comprising 13K paired images across 20categories"
+AD-PL,1,v2-01303,,,v2-01303,"we introduce AD-PL, a preference-optimized dataset tailored for industrial anomaly reasoning, consisting of 28,415 question-answering instances"
+AFMBench,1,v2-01235,,,v2-01235,we develop AFMBench—a comprehensive evaluation suite challenging LLM agents across the complete scientific workflow
+AI4I Predictive Maintenance,1,,v2-00348,,v2-00348,Experiments on three public benchmarks (the AI4I Predictive Maintenance Dataset)
+AssetOpsBench,1,,v2-01056,,v2-01056,"The platform integrates AssetOpsBench, which measures six dimensions of multi-agent performance and performs automated failure-mode discovery"
+AWS Welding Handbook,1,,v2-00123,,v2-00123,Experimental validations on the MVTec AD dataset and AWS Welding Handbook
+Baseline,1,v2-01483,,,v2-01483,predict defect regimes on our sparse Baseline dataset and our natural language Prompt dataset
+Blockworld,1,,v2-00787,,v2-00787,better performance compared to traditional methods in the classical planning domain of Blockworld and Housework
+CMAPSS,1,,v2-01793,,v2-01793,A proof of concept was implemented using the CMAPSS dataset and Google Agent Developer Kit (ADK)
+Cornell,1,,v2-04859,,v2-04859,competitive performance on single-object datasets (Cornell and Jacquard)
+DAGM,1,,v2-00973,,v2-00973,the largest improvement was on the DAGM dataset
+Defect Detection Question Answering (DDQA),1,v2-02753,,,v2-02753,"we contribute to the first multi-modal industrial anomaly detection training dataset, named Defect Detection Question Answering (DDQA)"
+Expert-AD,1,v2-00973,,,v2-00973,utilizes a meticulously constructed high-quality Chain-of-Thought dataset (Expert-AD) for training
+FDM-Bench,1,v2-01440,,,v2-01440,"we introduce FDM-Bench, a benchmark dataset designed to evaluate LLMs on FDM-specific tasks"
+Functional Manipulation Benchmark (FMB),1,,v2-03546,,v2-03546,subtasks derived from the Functional Manipulation Benchmark (FMB) and NIST Task Board Benchmarks
+Future Factories,1,,v2-00904,,v2-00904,"an academic public dataset (i.e., Future Factories)"
+GraspNet-1Billion,1,,v2-04859,,v2-04859,cluttered datasets (GraspNet-1Billion and OCID)
+GSM8K,1,,v2-03508,,v2-03508,an improvement in performance on the GSM8K and SVAMP benchmarks
+Habitat-MAS,1,v2-06782,,,v2-06782,along with a new benchmark named Habitat-MAS
+Hospital Item Transport Dataset (HITD),1,v2-06849,v2-06849,,v2-06849,We tested our approach on Hospital Item Transport Dataset(HITD) ... Our experimental dataset is available at https://github.com/Ghbbbbb/MCP
+Housework,1,,v2-00787,,v2-00787,better performance compared to traditional methods in the classical planning domain of Blockworld and Housework
+HUST,1,,v2-05764,,v2-05764,Experiments on the HUST dataset show that the proposed model outperforms the state-of-the-art models
+IoTBench,1,v2-02196,,,v2-02196,"we introduce IoTBench, a benchmark of 400+ tasks across five industrial sites"
+ISDB,1,,v2-01184,,v2-01184,we test the model on the ISDB benchmark and another real-world plant dataset
+Jacquard,1,,v2-04859,,v2-04859,competitive performance on single-object datasets (Cornell and Jacquard)
+LEGO,1,,v2-00133,,v2-00133,"On the LEGO benchmark, our method improves pose-agnostic anomaly detection by 2.4% in image-level AUROC"
+LEIA-Plan,1,v2-00906,,,v2-00906,"we further introduce LEIA-Plan, a laser etching industrial atomic-event and workflow planning dataset"
+LLM-BRAIn,1,v2-03578,,,v2-03578,We provide a dataset for LLM-BRAIn replication: huggingface.co/datasets/ArtemLykov/LLM BRAIn dataset
+LOCO-Annotations,1,v2-01818,,,v2-01818,A custom dataset “LOCO-Annotations” and a benchmark “LogiBench” are introduced to evaluate the LogiCode’s performance
+LogiBench,1,v2-01818,,,v2-01818,A custom dataset “LOCO-Annotations” and a benchmark “LogiBench” are introduced to evaluate the LogiCode’s performance
+Long-horizon Desktop Implicative Placement (LDIP),1,,v2-02166,,v2-02166,We validate the framework in the Long-horizon Desktop Implicative Placement (LDIP) dataset across various baseline models
+MAU-Set,1,v2-00683,,,v2-00683,"we introduce MAU-Set, a comprehensive dataset for Multi-type industrial Anomaly Understanding"
+MIMII,1,,v2-01269,,v2-01269,Experiments on the real-world MIMII dataset show that BReAD outperforms state-of-the-art AIAD methods
+MiniShift-3D,1,,v2-06494,,v2-06494,exemplified by the MiniShift-3D dataset—where raw point clouds exhibit arbitrary SO(3) rotations
+ML2HP,1,,v2-00695,,v2-00695,"On ML2HP and SHREC'17, the NAS-derived architecture attains 94.7% accuracy"
+MP6D,1,,v2-02531,,v2-02531,The experiments on the MP6D and ROBI datasets showcase that the proposed method has a better performance than MegaPose
+MSG,1,v2-03282,,,v2-03282,"compile a high-quality manufacturing scene graph generation (MSG) dataset, comprising 10,000 images of manufacturing and other industrial scenes"
+MVTec 3-D-AD,1,,v2-05791,,v2-05791,Extensive experiments on the MVTec 3-D-AD and Real3D-AD demonstrate our proposed MVP framework's superior zero-shot anomaly detection performance
+MVTec AD texture subset,1,,v2-00287,,v2-00287,trained on source texture data from the MVTec AD texture subset using annotated source-domain samples
+NASA CNC milling,1,,v2-00324,,v2-00324,"The proposed framework is validated using the NASA CNC milling dataset, with spindle motor current as the monitored variable"
+NIST Task Board Benchmarks,1,,v2-03546,,v2-03546,subtasks derived from the Functional Manipulation Benchmark (FMB) and NIST Task Board Benchmarks
+Objaverse-XL,1,,v2-06904,,v2-06904,We build our dataset from triangulated meshes derived from Objaverse-XL and Thingi10K datasets
+OCID,1,,v2-04859,,v2-04859,cluttered datasets (GraspNet-1Billion and OCID)
+Paderborn bearing,1,,v2-00272,,v2-00272,Experiments on the Paderborn bearing dataset show that the Basic LLM track achieves the strongest performance
+Phys-AD,1,v2-02436,,,v2-02436,"we introduce the Physics Anomaly Detection (Phys-AD) dataset, the first large-scale, real-world, physics-grounded video dataset for industrial anomaly detection"
+Planar Oxygen Sensor Element,1,,v2-00904,,v2-00904,"an industrial proprietary dataset (i.e., Planar Oxygen Sensor Element)"
+PLC-100,1,v2-02262,,,v2-02262,"a PLC-100 industrial dataset is constructed, which contains 10 types of 100 prompt words"
+ProDG,1,v2-03379,,,v2-03379,we introduce a novel dataset called the problem description generation (ProDG) dataset
+Prompt,1,v2-01483,,,v2-01483,predict defect regimes on our sparse Baseline dataset and our natural language Prompt dataset
+PV_actual AD,1,v2-00646,,,v2-00646,We collect and craft an actual solar panel dataset PV_actual AD
+Ravens,1,,v2-00293,,v2-00293,evaluated on a variety of long-horizon tasks from the Ravens benchmark
+Real3D-AD,1,,v2-05791,,v2-05791,Extensive experiments on the MVTec 3-D-AD and Real3D-AD demonstrate our proposed MVP framework's superior zero-shot anomaly detection performance
+Redwood rgb-d sample data of open3d,1,,v2-02038,,v2-02038,"this paper verifies based on the Redwood rgb-d sample data of open3d, without annotation or additional model files"
+RIAD,1,v2-00988,,,v2-00988,"We also introduce RIAD, a comprehensive IAD dataset with detailed anomaly annotations"
+ROBI,1,,v2-02531,,v2-02531,The experiments on the MP6D and ROBI datasets showcase that the proposed method has a better performance than MegaPose
+RoboCup at Home GPSR,1,,v2-00722,,v2-00722,The system was scoped for and benchmarked using commands from the RoboCup at Home GPSR task
+Robot Object Benchmark 20k (RobotOB-20k),1,v2-00276,,,v2-00276,"we propose the first object-centric multi-instruction manipulation dataset, Robot Object Benchmark 20k (RobotOB-20k)"
+SHREC'17,1,,v2-00695,,v2-00695,"On ML2HP and SHREC'17, the NAS-derived architecture attains 94.7% accuracy"
+Slice-100K,1,v2-06904,,,v2-06904,"we present Slice-100K, a first-of-its-kind dataset of over 100,000 G-code files, along with their tessellated CAD model"
+ST4Indux,1,v2-01182,,,v2-01182,"we construct ST4Indux, a PLC code dataset specifically for industrial systems control"
+SVAMP,1,,v2-03508,,v2-03508,an improvement in performance on the GSM8K and SVAMP benchmarks
+SWaT,1,,v2-06302,,v2-06302,Experiments on SWaT ICS testbed show that Performance mode achieves an F1 score of 96.33%
+Tennessee Eastman Process (TEP),1,,v2-00016,,v2-00016,"three derived from the Tennessee Eastman Process (TEP) benchmark (Downs & Vogel, 1993) providing community-standard validation"
+Thingi10K,1,,v2-06904,,v2-06904,We build our dataset from triangulated meshes derived from Objaverse-XL and Thingi10K datasets
+UniAD,1,v2-01274,,,v2-01274,"we introduce UniAD, a large-scale industrial anomaly detection dataset collected from real production lines"
+"unnamed: 10,000-scene 3D printing part layout",1,v2-00039,,,v2-00039,"construct a dataset of 10,000 scene samples ... A representative subset of the dataset is made publicly available"
+unnamed: 1437 FDM printed formulations compiled from literature and in-house data,1,,v2-03071,,v2-03071,trained on a dataset consisting of 1437 fused deposition modelling (FDM) printed formulations that were extracted from both the literature and in-house data
+"unnamed: 20,000 synthetic URScript fine-tuning samples based on 514 human-created examples",1,v2-02244,,,v2-02244,"A fine-tuning dataset of 20,000 synthetic samples, based on 514 validated human-created examples, enhances performance"
+unnamed: 29 industrial technical documents corpus (~730 pages),1,v2-00981,,,v2-00981,"construct a domain-specific dataset of 29 documents ($\approx 730$ pages), including installation guides, technical manuals, and product catalogs"
+unnamed: 52 FSM Verilog security test cases,1,v2-00844,,,v2-00844,we build a dataset of 52 test cases collected from multiple sources
+"unnamed: 560,000-image material extrusion defect dataset generated via visualized automatic annotation system (VASS)",1,v2-01426,,,v2-01426,"trained by the dataset with over 560,000 images generated through a visualized automatic annotation system (VASS)"
+unnamed: 90 FAQs derived from an industrial 3D printer set-up manual,1,v2-06828,,,v2-06828,we compiled a dataset of 90 frequently asked questions (FAQs) derived from a real-world industrial manual
+unnamed: 914-task vendor-aware PLC Structured Text generation,1,v2-01736,,,v2-01736,AutoPLC achieves 90%+ compilation success on our 914-task benchmark (covering general-purpose and process control functions)
+unnamed: abrasive belt grinding domain-specific evaluation set (five question types),1,v2-00127,,,v2-00127,A domain-specific evaluation set covering five question types is constructed to benchmark the performance of seven mainstream large language models
+unnamed: annotated AFM defect dataset spanning organic and inorganic samples,1,v2-02468,,,v2-02468,We curated an annotated AFM defect dataset spanning organic and inorganic samples to train the defect detection model
+unnamed: artifact-centric X-ray inspection QA dataset (ROI-annotated images and procedural QA pairs),1,v2-00311,,,v2-00311,combines ROI-level annotated X-ray images for factual visual QA with expert-verified procedural QA pairs
+unnamed: benchmark dataset of annotated multimodal HRC episodes,1,v2-00185,,,v2-00185,"release a benchmark dataset of annotated multimodal HRC episodes containing workspace and robot wrist camera videos, robot joint states, and labeled intervention events"
+unnamed: CNC assistant corpus of 221 question-answer pairs and 10 procedures in Spanish and Basque,1,v2-02465,,,v2-02465,the compiled corpus includes 221 question-answer pairs and 10 detailed procedures from an industrial CNC programming setting in Spanish and Basque
+unnamed: CNC fault diagnosis benchmark datasets,1,v2-01313,,,v2-01313,outperforming engineers with two years of professional experience on our constructed benchmark datasets
+unnamed: CNC tool selection and tool replacement supervised fine-tuning,1,v2-01140,,,v2-01140,"a domain-specific knowledge base, a supervised fine-tuning dataset, and a multi-dimensional evaluation protocol are constructed"
+unnamed: collection of 100 LLM prompts in 10 categories for PLC/DCS control logic generation,1,v2-03929,,,v2-03929,we created 100 LLM prompts in 10 representative categories to analyze control logic generation for of PLCs and DCS
+unnamed: curated physical-inspection-of-electronics question-answer,1,v2-00310,,,v2-00310,"The system integrates a curated domain-specific question–answer dataset, parameter-efficient fine-tuning using low-rank adaptation"
+unnamed: custom JSONL dataset of curated G-code samples for 15 objects,1,v2-02768,,,v2-02768,"the creation of a custom JSONL dataset containing curated G-code samples for 15 objects, which was used to fine-tune StarCoder2-3B"
+unnamed: customized parallel Natural Language-ST Code pair,1,v2-00292,,,v2-00292,Trained on a customized parallel dataset of Natural Language–ST Code pairs stratified by logical complexity
+unnamed: dataset of 220 diverse fabrics with RGB images and synchronized visuotactile and pressure data,1,v2-02669,,,v2-02669,"We also release a dataset of 220 diverse fabrics, each with RGB images and synchronized visuotactile and pressure data"
+unnamed: domain-specific dataset aligning IEC 61131-3 ST code with natural language descriptions,1,v2-02841,,,v2-02841,We first construct a domain-specific dataset that aligns ST code with corresponding natural language descriptions
+unnamed: fine-tuning datasets for CNC machine tool fault diagnosis,1,v2-04061,,,v2-04061,constructing Knowledge Graphs (KGs) and fine-tuning datasets for industrial fields fine-tuning and deploying LLMs
+unnamed: frozen 285-question Mitsubishi FX-series IL code-generation,1,,v2-00165,,v2-00165,in both LLM-only and Retrieval-Augmented Generation (RAG) configurations on a frozen 285-question dataset
+unnamed: HRC scene understanding,1,v2-01966,,,v2-01966,we compile an HRC scene understanding dataset and set up a laboratory-level experimental platform
+"unnamed: hybrid synthetic fine-tuning dataset (2,663 cases) for OFSLMs",1,v2-03623,,,v2-03623,"develop a hybrid synthetic fine-tuning dataset with human and GPT-4's annotation. This dataset contains 2,663 cases"
+unnamed: implicit instruction-based data set for VLM fine-tuning,1,v2-00476,,,v2-00476,"Owing to the lack of relevant data, an implicit instruction-based data set was constructed for fine-tuning the VLMs"
+unnamed: industrial embodied intelligence behavior diagnosis and instruction dataset/benchmark (sorting and palletizing),1,v2-00688,,,v2-00688,we construct a specialized dataset and establish benchmarks for industrial embodied intelligence behavior diagnosis and instructions
+unnamed: LPBF 17-4 PH and 316L stainless steel process-property experimental datasets,1,v2-01973,,,v2-01973,we generate experimental datasets from 17-4 PH and 316L stainless steels (SSs) in Laser Powder Bed Fusion (LPBF)
+"unnamed: MES equipment maintenance records dataset (29,736 records, automotive parts manufacturer)",1,,v2-00512,,v2-00512,"a large-scale MES dataset consisting of 29,736 equipment maintenance records from a major automotive parts manufacturer"
+"unnamed: multi-modal question-answering instruction dataset for industrial anomaly detection (1,890 QA pairs)",1,v2-02666,,,v2-02666,"We construct a multi-modal question-answering instruction dataset using GPT-4V, containing 1,890 high-quality question-answer pairs"
+unnamed: multimodal image-text stiction,1,v2-01184,,,v2-01184,we construct a multimodal dataset based on the semantics of these shapes for image–text alignment
+unnamed: paired IEC 61131-3 LD-SFC program text datasets,1,v2-02152,,,v2-02152,we constructed several datasets consisting of paired textual representations of SFC and LD programs that conform to the IEC 61131-3 standard
+unnamed: PLC natural language instruction and ST code pair,1,v2-01160,,,v2-01160,"fine-tuned using a dataset of PLC natural language instructions paired with ST language code, with assistance from Qwen in data collection"
+unnamed: prompt-completion dataset for prompt-to-G-code generation,1,v2-02768,,,v2-02768,supported by the development of a new promptcompletion dataset tailored to the task
+unnamed: proprietary milling cutter,1,,v2-01608,,v2-01608,experimental validation on the PHM 2010 dataset and a proprietary milling cutter dataset
+unnamed: publicly accessible AM defect,1,,v2-00458,,v2-00458,Extensive tests on the publicly accessible AM defect dataset confirm that DCSL is more efficacious
+unnamed: real-world and synthetic ST code dataset with five vulnerability types,1,v2-01321,,,v2-01321,we build a dataset combining real-world and synthetic ST code with five vulnerability types
+unnamed: real-world IIoT metalworking fluid degradation multivariate time series,1,v2-01329,,,v2-01329,This article presents a multivariate time series dataset detailing the physicochemical degradation of an industrial metalworking fluid (MWF)
+unnamed: sample dataset of natural-language specifications for Structured Text PLC code generation,1,v2-04023,,,v2-04023,making a sample dataset in this context and generating Structured Text code from specifications presented in a natural language format
+unnamed: step-level tool-call safety dataset and cross-domain benchmark for industrial LLM agents,1,v2-00831,,,v2-00831,we present a guardrail-oriented dataset and benchmark for industrial LLM agents
+unnamed: task-specific robot command interpretation dataset for LLM fine-tuning,1,v2-00722,,,v2-00722,An automated process to generate a task-specific dataset in robot command interpretation for fine-tuning LLMs
+unnamed: task-to-reward-components,1,v2-03398,,,v2-03398,we have constructed a task→reward components dataset and fine-tuned a Reward Component Generator (RCG) using this dataset
+unnamed: vat photopolymerization resin deposition status image,1,v2-03611,,,v2-03611,a dataset pertaining to the resin deposition status in vat photopolymerization ... is collected
+"unnamed: verifiable PLC code generation benchmark (NL requirements, formal specifications, reference PLC code)",1,v2-00244,,,v2-00244,we first establish a new benchmark specially designed for the critical area of verifiable PLC code generation
+VAGUE,1,,v2-00476,,v2-00476,state-of-the-art performance on both this study's constructed data set and the public VAGUE benchmark
+Wecommend,1,v2-00814,,,v2-00814,"we construct Wecommend, a dataset encompassing 1009 sets of on-site welding production records and 177 standardized parameters"
+WFDD,1,,v2-00988,,v2-00988,"Extensive experiments on MVTec-AD, Visa, WFDD, and RIAD"
+YCB-Video,1,,v2-01334,,v2-01334,"We evaluate our method on the YCB-Video dataset, achieving a state-of-the-art Average Recall (AR) score of 75.8"

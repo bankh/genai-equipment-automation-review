@@ -1,0 +1,33 @@
+{
+  "records": 1078,
+  "classified": 1078,
+  "missing": 0,
+  "by_capability": {
+    "A4": 350,
+    "A5": 49,
+    "A2": 295,
+    "A3": 132,
+    "A6": 108,
+    "A1": 144
+  },
+  "by_equipment": {
+    "E4": 145,
+    "E5": 91,
+    "E1": 56,
+    "cross": 323,
+    "E2": 393,
+    "E3": 70
+  },
+  "by_lifecycle": {
+    "mon": 403,
+    "oper": 287,
+    "prog": 154,
+    "plan": 234
+  },
+  "by_fit": {
+    "strong": 500,
+    "weak": 473,
+    "off": 105
+  },
+  "batches": 22
+}

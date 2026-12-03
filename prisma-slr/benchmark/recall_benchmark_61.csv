@@ -1,0 +1,62 @@
+key,tier,arxiv,doi,title
+abdelaal2025gllm,PP,yes,,GLLM: Self-corrective G-code generation using large language models with user feedback
+vsket2025large,PR,no,10.14743/apem2025.2.537,Large language models for G-code generation in CNC machining: A comparison of ChatGPT-3.5 and ChatGPT-4o
+syniawa2026semi,PR,no,10.3390/robotics15040079,Semi-automated programming of industrial robotic systems using large language models and standardized data model
+liang2023code,PR,no,10.1109/icra48891.2023.10160591,Code as policies: Language model programs for embodied control
+singh2022progprompt,PP,yes,,Progprompt: Generating situated robot task plans using large language models
+fakih2024llm4plc,PR,no,10.1145/3639477.3639743,Llm4plc: Harnessing large language models for verifiable programming of plcs in industrial control systems
+liu2026agents4plc,PR,no,10.1109/TSE.2026.3667895,Agents4plc: Automating closed-loop plc code generation and verification in industrial control systems using llm-based agents
+ren2025metaindux,PR,no,10.1016/j.asoc.2025.113673,MetaIndux-PLC: A Control Logic-Guided LLM for PLC code generation in industrial control systems
+yang2025autoplc,PR,no,10.1109/ase63991.2025.00297,Autoplc: Generating vendor-aware structured text for programmable logic controllers
+koziolek2025spec2control,PP,yes,,Spec2Control: Automating PLC/DCS Control-Logic Engineering from Natural Language Requirements with LLMs-A Multi-Plant Evaluation
+xia2024leveraging,PR,no,10.1016/j.rcim.2024.102728,Leveraging error-assisted fine-tuning large language models for manufacturing excellence
+zhao2026large,PR,no,10.1016/j.aei.2025.103888,A Large language model-based multi-agent manufacturing system for intelligent shopfloors
+fan2025embodied,PR,no,10.1007/s10845-023-02294-y,Embodied intelligence in manufacturing: leveraging large language models for autonomous industrial robotics
+nithya2026reinforcement,PR,no,10.1109/icirca69024.2026.11570540,Reinforcement-Enhanced LLM-based Intelligent Robotics Programming for Autonomous Industrial Automation Systems
+fan2025automex,PR,no,10.1016/j.matdes.2025.113644,AutoMEX: Streamlining material extrusion with AI agents powered by large language models and knowledge graphs
+samani2026programming,PP,yes,,Programming Manufacturing Robots with Imperfect AI: LLMs as Tuning Experts for FDM Print Configuration Selection
+badini2023assessing,PR,no,10.1016/j.aiepr.2023.03.003,Assessing the capabilities of ChatGPT to improve additive manufacturing troubleshooting
+xia2025control,PR,no,10.1109/etfa65518.2025.11205539,Control Industrial Automation System with Large Language Model Agents
+xia2024incorporating,PP,yes,,Incorporating large language models into production systems for enhanced task automation and flexibility
+xia2024applying,PR,no,10.17560/atp.v66i6-7.2739,Applying Large Language Models for intelligent industrial automation
+xia2026integrating,PP,no,,Integrating Large Language Model Agents with Digital Twins for Industrial Autonomous Systems
+graul2026ai,PR,no,10.3390/app16115428,AI Agents in Industry 4.0: AAS--OPC UA--LLM Architecture as the Foundation of Intelligent Manufacturing Systems in the Context of Industrial Enterprise Implementation
+wang2024data,PR,no,10.1016/j.jmsy.2024.04.011,A data and knowledge driven autonomous intelligent manufacturing system for intelligent factories
+vyas2025autonomous,PR,no,10.1016/j.ifacol.2025.07.170,Autonomous industrial control using an agentic framework with large language models
+wang2026vlabot,PR,no,10.1016/j.rcim.2026.103268,VLAbot: A human Vision--Language--Action models interaction framework for robotic assembly
+odabasi2025learning,PR,no,10.1109/case58245.2025.11163852,Learning Machine Tending from Demonstration with Multimodal LLMs
+ji2024foundation,PR,no,10.1038/s41598-024-75715-4,Foundation models assist in human--robot collaboration assembly
+qi2026llm,PR,no,10.1016/j.rcim.2025.103096,LLM-driven symbolic planning and hierarchical imitation learning for long-horizon deformable object assembly
+erfani2026large,PR,no,10.1115/1.4071805,Large Language Model-Augmented Semantic Digital Twins for Real-Time Fault Diagnosis and Closed-Loop Control
+jadhav2025llm,PR,yes,10.21203/rs.3.rs-4945366/v1,Llm-3D print: large language models to monitor and control 3D printing
+fan2025mavila,PR,no,10.1016/j.jmsy.2025.02.017,MaViLa: Unlocking new potentials in smart manufacturing through vision language models
+eslaminia2024fdm,PP,yes,,Fdm-bench: A comprehensive benchmark for evaluating large language models in additive manufacturing tasks
+gu2024anomalygpt,PR,no,10.1609/aaai.v38i3.27963,Anomalygpt: Detecting industrial anomalies using large vision-language models
+zang2025sage,PR,no,10.1145/3746027.3755725,SAGE: A Visual Language Model for Anomaly Detection via Fact Enhancement and Entropy-aware Alignment
+ferdousi2026defecttwin,PR,no,10.1109/access.2026.3681818,Defecttwin: When llm meets digital twin for railway defect inspection
+mandal2025evaluating,PR,no,10.1038/s41467-025-64105-7,Evaluating large language model agents for automation of atomic force microscopy
+senuma2026llm,PR,no,10.1117/12.3101682,LLM-powered fab operation assistant for CD-SEM recipe creation
+chen2025scanbot,PP,yes,,ScanBot: A Benchmark for Precision Robotic Surface Scanning with Industrial Laser Profilers
+chen2026task,PP,yes,,Task-Aware Scanning Parameter Configuration for Robotic Inspection Using Vision Language Embeddings and Hyperdimensional Computing
+xu2026deep,PR,no,10.1016/j.aei.2025.103997,Deep digital twin-powered large vision-language model for multi-scenario industrial fault diagnosis
+khajavi2026vision,PR,no,10.1080/00207543.2026.2693038,Vision--language model-enabled cyberphysical link: emerging possibilities for production and operations management
+lee2026correct,PP,yes,,Correct-by-Construction G-Code Generation: A Neuro-Symbolic Approach via Separation Logic
+pour2025few,PP,yes,,Few-Shot VLM-Based G-Code and HMI Verification in CNC Machining
+ravichandran2026safety,PR,no,,Safety guardrails for LLM-enabled robots
+yang2024plug,PR,no,10.1109/icra57147.2024.10611447,Plug in the safety chip: Enforcing constraints for llm-driven robot agents
+kim2026robocritics,PR,no,10.1145/3757279.3785550,Robocritics: Enabling reliable end-to-end llm robot programming through expert-informed critics
+eslaminia2026llm,PP,yes,,LLM-ADAM: A Generalizable LLM Agent Framework for Pre-Print Anomaly Detection in Additive Manufacturing
+schall2026safe,PR,no,10.1007/s43684-026-00136-1,Safe integration of Large Language Models into industrial process control: a multi-agent architecture with P\&ID-grounded validation
+lim2026logic,PP,yes,,Logic-Based Verification of Task Allocation for LLM-Enabled Multi-Agent Manufacturing Systems
+jeon2025chatcnc,PR,no,10.1016/j.jmsy.2025.01.018,ChatCNC: Conversational machine monitoring via large language model and real-time data retrieval augmented generation
+patel2024open,PR,no,10.1109/tencon61640.2024.10902873,An open framework for smart retrofitting of legacy industrial machines towards Industry 4.0
+hoang2026knowledge,PR,no,10.1016/j.ijpe.2026.110091,"Knowledge graph fusion with large language models for accurate, explainable manufacturing process planning"
+tarapder2026edge,PR,no,10.63125/eyk64r16,EDGE Artificial Intelligence Based Automation For Ultra-Low-Latency Control In Industrial Robotic Systems
+hidalgo2025multimodal,PR,no,10.3390/s25247540,Multimodal Cognitive Architecture with Local Generative AI for Industrial Control of Concrete Plants on Edge Devices
+hidalgo2026local,PR,no,10.3390/electronics15122547,Local LLMs for Industrial Supervision and Control: An Edge AI Event-Driven Architecture for Proactive Operational Context Management in Real Industrial Environments
+kiangala2024experimental,PR,no,10.1007/s00170-024-13492-0,An experimental hybrid customized AI and generative AI chatbot human machine interface to improve a factory troubleshooting downtime in the context of Industry 5.0
+alanazi2025industrial,PR,no,10.2118/224681-ms,Industrial Generative Artificial Intelligence Solutions at the Edge
+gonzalez2026hybrid,PR,no,10.3390/ai7020051,Hybrid AI and LLM-Enabled Agent-Based Real-Time Decision Support Architecture for Industrial Batch Processes: A Clean-in-Place Case Study
+hornyak2026plc,PR,no,10.1109/iccc71363.2026.11593197,PLC-Integrated Large Language Models for Interpretable Control in Industrial Automation
+jagdish2026harnessing,PR,no,10.1080/09537287.2026.2670524,Harnessing Generative Artificial Intelligence for predictive maintenance: a case study in the tyre manufacturing industry
+boskabadi2025industrial,PR,no,10.1016/j.coche.2025.101150,Industrial Agentic AI and generative modeling in complex systems

@@ -1,0 +1,20 @@
+{
+  "input": 7456,
+  "removed_prefilter": 373,
+  "by_rule": {
+    "R1": 370,
+    "R2": 3
+  },
+  "by_reason": {
+    "R1:short survey": 5,
+    "R1:editorial": 9,
+    "R2:retraction/erratum": 3,
+    "R1:note": 5,
+    "R1:book": 19,
+    "R1:meeting": 23,
+    "R1:books": 40,
+    "R1:conference review": 269
+  },
+  "to_screen": 7083,
+  "with_abstract": 5715
+}

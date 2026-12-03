@@ -1,0 +1,57 @@
+url,kind,rec_id,year,title,doi
+https://drive.google.com/drive/folders/1RTYGFb2dvBAsXXD5v7OTXq07QpIXMcTA?usp=drive_link,other,v2-00039,2026,A novel reinforcement-learning-enhanced autonomous layout method for 3D printing parts using a small-parameter vision-language model,10.1016/j.jmsy.2026.05.016
+https://assembrain.github.io/,project-page,v2-00111,2026,AssemBrain: Towards embodied intelligence paradigms for human–robot collaboration in manufacturing,10.1016/j.cie.2026.112070
+https://github.com/SongyuanSui/EdgeCloud-AD,github,v2-00206,2026,ECLAD: An Edge-Cloud Collaborative Agentic Framework for Interpretable Anomaly Detection in Predictive Maintenance,10.1145/3774905.3793127
+https://github.com/CuriousLad1000/RoboSpection,github,v2-00388,2026,Human–robot collaborative visual inspection with Large Language Models,10.1016/j.rcim.2025.103154
+https://github.com/Vcan12600/gauge-readingmm,github,v2-00421,2026,Language as a Supervisor: A Text-Driven Visual Learning Approach for General Purpose Meter Reading,10.1117/12.3095244
+https://github.com/Zero-coder/Prompt2Act,github,v2-00451,2026,Prompt2Act: Mapping prompts into sequence of robotic actions with large foundation models,10.1016/j.inffus.2025.103923
+https://github.com/WuDuidi/MLLM-HRC-Survey,github,v2-00530,2026,Empowering natural human–robot collaboration through multimodal language models and spatial intelligence: Pathways and perspectives,10.1016/j.rcim.2025.103064
+https://github.com/RoBorregos/frida-cortex,github,v2-00722,2026,Taming the LLM: Reliable Task Planning for Robotics Using Parsing and Grounding,10.1007/978-3-032-09037-9_24
+https://github.com/intelligolabs/KairosAD,github,v2-00935,2026,KairosAD: A SAM-Based Model for Industrial Anomaly Detection on Embedded Devices,10.1007/978-3-032-10185-3_4
+https://github.com/denghuilin-cyber/VMAD,github,v2-00988,2026,VMAD: Visual-Enhanced Multimodal Large Language Model for Zero-Shot Anomaly Detection,10.1109/tase.2025.3591656
+https://github.com/Rong2026/work-1,github,v2-01086,2026,DifferAD-R1: A Difference-Guided Industrial Anomaly Localization with Multimodal Large Language Models,10.1109/tcsvt.2026.3704942
+https://jkx-yy.github.io/,project-page,v2-01281,2025,Task-oriented adaptive learning of robot manipulation skills,10.1007/s10015-025-01036-y
+https://github.com/amoreZgx1n/SAGE,github,v2-01303,2025,SAGE: A Visual Language Model for Anomaly Detection via Fact Enhancement and Entropy-aware Alignment,10.1145/3746027.3755725
+https://github.com/WanqingXia/HRC_DetAnyPose,github,v2-01334,2025,Large vision-language models enabled novel objects 6D pose estimation for human-robot collaboration,10.1016/j.rcim.2025.103030
+https://github.com/YahuiCheng/MGVCLIP,github,v2-01380,2025,An efficient and scale-aware zero-shot industrial anomaly detection technique based on optimized CLIP,10.1016/j.measurement.2025.117443
+https://language-driven-grasping.github.io,project-page,v2-01429,2025,Language-driven closed-loop grasping with model-predictive trajectory optimization,10.1016/j.mechatronics.2025.103335
+https://github.com/Analytics-Everywhere-Lab/vqixai,github,v2-01603,2025,XEdgeAI: A human-centered industrial inspection framework with data-centric Explainable Edge AI approach,10.1016/j.inffus.2024.102782
+https://github.com/22strongestme/LOCO-Annotations,github,v2-01818,2025,LogiCode: An LLM-Driven Framework for Logical Anomaly Detection,10.1109/tase.2024.3468464
+https://sites.google.com/view/gscfdr,project-page,v2-01822,2025,Goal-oriented Semantic Communication for Fast Robotic Fault Detection and Recovery,10.1109/globecom59602.2025.11432353
+https://emergentsystemlabstudent.github.io/SpCoRAP/,project-page,v2-01899,2025,Spatial Concepts-Based Prompts With Large Language Models for Robot Action Planning,10.1109/access.2025.3647727
+https://github.com/LiZeWen1225/IAD-GPT,github,v2-01935,2025,IAD-GPT: Advancing Visual Knowledge in Multimodal Large Language Model for Industrial Anomaly Detection,10.1109/tim.2025.3635334
+https://tinyurl.com/MobileRobotGPT4LLaMA2024,other,v2-01988,2025,Deployment of Large Language Models to Control Mobile Robots at the Edge,10.1109/icmcr64890.2025.10963303
+https://youtu.be/u2rkymOjVQ4,video,v2-02063,2025,An End-to-End GPT-4o Informed Pipeline for Manipulation Task Planning with Sim2Real Validation,10.1109/iccre65455.2025.11093514
+https://axtiop.github.io/GPTAlly,project-page,v2-02130,2025,GPTAlly: A Safety-Oriented System for Human-Robot Collaboration Based on Foundation Models,10.1109/sii59315.2025.10870936
+https://github.com/YuchenXia/LLM4IAS,github,v2-02131,2025,Control Industrial Automation System with Large Language Model Agents,10.1109/etfa65518.2025.11205539
+https://github.com/Ghbbbbb/Triple-S,github,v2-02166,2025,Triple-S: A Collaborative Multi-LLM Framework for Solving Long-Horizon Implicative Tasks in Robotics,10.1109/iros60139.2025.11246810
+https://github.com/t1end4t/llm-robotics,github,v2-02244,2025,Empowering Universal Robot Programming with Fine-Tuned Large Language Models,10.4108/airo.8983
+https://bloxnet.org/,project-page,v2-02430,2025,"Blox-Net: Generative Design-for-Robot-Assembly Using VLM Supervision, Physics Simulation, and a Robot with Reset",10.1109/icra55743.2025.11127489
+https://guyao2023.github.io/Phys-AD/,project-page,v2-02436,2025,Towards Visual Discrimination and Reasoning of Real-World Physical Dynamics: Physics-Grounded Anomaly Detection,10.1109/cvpr52734.2025.02831
+https://github.com/Zhengxuez/generate_correct,github,v2-02462,2025,GenCo: A Dual VLM Generate-Correct Framework for Adaptive Peg-in-Hole Robotics,10.1109/icra55743.2025.11128409
+https://github.com/idealab-isu/AFM-LLM-Defect-Guidance,github,v2-02468,2025,Conversational LLM-Based Decision Support for Defect Classification in AFM Images,10.1109/ojim.2025.3592284
+https://github.com/sunhan1997/IndusPose,github,v2-02531,2025,Metal Parts’ Zero-Shot 6D Pose Estimation via Foundation Model and Template Update for Industrial Scenario,10.1109/tim.2025.3573360
+https://github.com/ozzyuni/LMPVC,github,v2-02602,2025,LMPVC and Policy Bank: Adaptive voice control for industrial robots with code generating LLMs and reusable Pythonic policies,10.1109/ro-man63969.2025.11217706
+https://wangyian-me.github.io/MatchMaker/,project-page,v2-02615,2025,MatchMaker: Automated Asset Generation for Robotic Assembly,10.1109/icra55743.2025.11128440
+https://github.com/ChathurangiShyalika/SmartPilot,github,v2-02731,2025,SmartPilot: A Multiagent CoPilot for Adaptive and Intelligent Manufacturing,10.1109/cai64502.2025.00007
+https://sites.google.com/uci.edu/llm4plc/home,project-page,v2-03005,2024,LLM4PLC: Harnessing Large Language Models for Verifiable Programming of PLCs in Industrial Control Systems,10.1145/3639477.3639743
+https://diffusion-pbd.github.io,project-page,v2-03156,2024,Diffusion-PbD: Generalizable Robot Programming by Demonstration with Diffusion Features,10.1109/iros58592.2024.10802625
+https://sites.google.com/stanford.edu/droc,project-page,v2-03196,2024,Distilling and Retrieving Generalizable Knowledge for Robot Manipulation via Language Corrections,10.1109/icra57147.2024.10610455
+https://github.com/omron-sinicx/ViLaIn,github,v2-03379,2024,Vision-Language Interpreter for Robot Task Planning,10.1109/icra57147.2024.10611112
+https://github.com/LISMS-AKL-NZ/DuCAS,github,v2-03385,2024,DuCAS: A knowledge-enhanced dual-hand compositional action segmentation method for human-robot collaborative assembly,10.1109/iros58592.2024.10802758
+https://talk-machines.github.io,project-page,v2-03394,2024,TalkWithMachines: Enhancing Human-Robot Interaction Through Large/Vision Language Models,10.1109/irc63610.2024.00039
+https://jkx-yy.github.io/RCG/,project-page,v2-03398,2024,Reward Design Framework Based on Reward Components and Large Language Models,10.1109/icairc64177.2024.10899926
+https://github.com/RROS-Lab/Human-Robot-Preference-Planning,github,v2-03409,2024,Preference Elicitation and Incorporation for Human-Robot Task Scheduling,10.1109/case59546.2024.10711695
+https://github.com/NOMIzy/LLM-Project,github,v2-03524,2024,LLM-Project: Automated Engineering Task Planning via Generative AI and WBS Integration,10.1109/cyber63482.2024.10749328
+https://dex-code-gen.github.io/dex-code-gen/,project-page,v2-03546,2024,GenCHiP: Generating Robot Policy Code for High-Precision and Contact-Rich Manipulation Tasks,10.1109/iros58592.2024.10801525
+http://labor-agent.github.io,project-page,v2-03553,2024,Large Language Models for Orchestrating Bimanual Robots,10.1109/humanoids58906.2024.10769891
+https://youtu.be/BDdSSEP6HJw,video,v2-03569,2024,Ensuring Safety in LLM-Driven Robotics: A Cross-Layer Sequence Supervision Mechanism,10.1109/iros58592.2024.10801576
+https://huggingface.co/datasets/ArtemLykov/LLM_BRAIn_dataset,huggingface,v2-03578,2024,LLM-BRAIn: AI-driven Fast Generation of Robot Behaviour Tree based on Large Language Model,10.1109/fllm63129.2024.10852491
+https://github.com/FuNz-0/PromptAD,github,v2-03624,2024,PromptAD: Learning Prompts with only Normal Samples for Few-Shot Anomaly Detection,10.1109/cvpr52733.2024.01594
+https://github.com/YuchenXia/GPT4IndustrialAutomation,github,v2-03891,2023,Towards autonomous system: Flexible modular production system enhanced with large language model agents,10.1109/etfa54631.2023.10275362
+https://github.com/lcroy/ToD4IR/tree/main/dataset,github,v2-03953,2023,IRWoZ: Constructing an Industrial Robot Wizard-of-OZ Dialoguing Dataset,10.1109/access.2023.3259325
+https://github.com/lcroy/ToD4IR,github,v2-04193,2022,ToD4IR: A Humanised Task-Oriented Dialogue System for Industrial Robots,10.1109/access.2022.3202554
+https://arthurfenderbucker.github.io/NL_trajectory_reshaper/,project-page,v2-04251,2022,Reshaping Robot Trajectories Using Natural Language Commands: A Study of Multi-Modal Data Alignment Using Transformers,10.1109/iros47612.2022.9981810
+https://github.com/ChathurangiShyalika/SmartPilot,github,v2-06784,2025,SmartPilot:Agent-Based CoPilot for Intelligent Manufacturing,
+https://github.com/jam-cc/MMAD,github,v2-06810,2025,MMAD: A COMPREHENSIVE BENCHMARK FOR MULTIMODAL LARGE LANGUAGE MODELS IN INDUSTRIAL ANOMALY DETECTION,
+https://github.com/Ghbbbbb/MCP,github,v2-06849,2024,Middle Code Prediction: Enhancing Code Generation for Uncommon Programming Languages in Robotics,

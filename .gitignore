@@ -1,0 +1,7 @@
+# API credentials
+.env
+
+# Python and editor leftovers
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,21 @@
+{
+  "to_screen": 7083,
+  "screened": 7083,
+  "missing": 0,
+  "unknown_ids": 0,
+  "duplicate_ids": 0,
+  "decisions": {
+    "EXCLUDE": 6005,
+    "INCLUDE": 440,
+    "MAYBE": 638
+  },
+  "exclude_codes": {
+    "X3": 1523,
+    "X2": 3329,
+    "X6": 610,
+    "X5": 57,
+    "X4": 117,
+    "X1": 369
+  },
+  "batches": 95
+}

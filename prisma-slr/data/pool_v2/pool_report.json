@@ -1,0 +1,14 @@
+{
+  "identified_per_source": {
+    "scopus": 5424,
+    "wos": 1671,
+    "ieee": 2785
+  },
+  "identified_total": 9880,
+  "after_dedup": 7456,
+  "duplicates_removed": 2424,
+  "fuzzy_merges": 77,
+  "in_2_or_3_dbs": 2052,
+  "retrieval_date": "2026-07-16",
+  "query_version": "v2"
+}
